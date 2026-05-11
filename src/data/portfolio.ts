@@ -1,0 +1,66 @@
+export const personalData = {
+  name: "Dharmanshu Kashyap",
+  role: "MERN Stack Developer & Computer Science Engineer",
+  education: {
+    degree: "Bachelor of Technology (B.Tech)",
+    major: "Computer Science Engineering",
+    institution: "Shri Vaishnav Institute of Information Technology (SVVV)",
+    period: "Graduation June 2025",
+    cgpa: "7.04",
+  },
+  experience: [
+    {
+      role: "Junior Software Engineering Intern",
+      company: "Redlinux Technosolutions Pvt. Ltd.",
+      period: "Jan 2025 – May 2025",
+      points: [
+        "Built interactive web features using React.js and JavaScript for production web applications.",
+        "Collaborated with developers and designers to transform product ideas into functional application features.",
+        "Developed reusable UI components and integrated backend APIs.",
+        "Assisted in debugging, troubleshooting issues, and optimizing application performance.",
+      ],
+    },
+  ],
+  skills: [
+    { name: "React.js", category: "Frontend" },
+    { name: "Node.js", category: "Backend" },
+    { name: "MongoDB", category: "Database" },
+    { name: "Express.js", category: "Backend" },
+    { name: "JavaScript", category: "Programming" },
+    { name: "C++", category: "Programming" },
+    { name: "REST APIs", category: "Architecture" },
+    { name: "Firebase", category: "Cloud" },
+    { name: "Git", category: "Tools" },
+    { name: "Postman", category: "Tools" },
+    { name: "Zapier", category: "Automation" },
+  ],
+  projects: [
+    {
+      title: "CoWatch",
+      tagline: "Virtual Theatre Platform",
+      description: "A full-stack web application enables synchronized video streaming for users using real-time communication.",
+      stack: ["MongoDB", "Express.js", "React.js", "Node.js"],
+      link: "https://co-watch-main.vercel.app/",
+      metaphor: "3D synchronized data nodes",
+    },
+    {
+      title: "PodiCast",
+      tagline: "Podcast Hosting Application",
+      description: "Web platform for podcast creators to upload, manage, and share content with Firebase integration.",
+      stack: ["JavaScript", "Firebase", "CSS3"],
+      link: "https://podi-cast.vercel.app/",
+      metaphor: "Waveform holographic spectrum",
+    },
+  ],
+  certification: {
+    title: "Introduction to Cloud Computing",
+    issuer: "IBM (Coursera)",
+    score: "98/100",
+    skills: ["Cloud Fundamentals", "AWS Basics", "Google Cloud Platform"],
+  },
+  contact: {
+    email: "dharmanshukashyap30@gmail.com",
+    linkedin: "https://www.linkedin.com/in/dharmanshukashyap/",
+    github: "https://github.com/dharmanshukas100",
+  },
+};
