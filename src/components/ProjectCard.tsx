@@ -1,7 +1,7 @@
 import { motion } from 'motion/react';
 import { ExternalLink, Layers } from 'lucide-react';
 import { SiGithub } from "react-icons/si"
-import { cn } from '../lib/utils';
+// import { cn } from '../lib/utils';
 
 interface ProjectCardProps {
   title: string; 

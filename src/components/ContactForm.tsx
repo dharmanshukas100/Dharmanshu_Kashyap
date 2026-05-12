@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { Send, Terminal, AlertTriangle, CheckCircle2, Loader2 } from 'lucide-react';
+import { Send, Terminal, CheckCircle2, Loader2 } from 'lucide-react';
 import { cn } from '../lib/utils';
 
 export default function ContactForm() {

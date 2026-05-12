@@ -1,9 +1,9 @@
 import { useEffect, useState, useRef } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion} from 'motion/react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { 
-  Terminal, Cpu, Database, Network, Code2, Rocket, Cloud, Globe, 
+  Terminal, Cpu, Database, Cloud, 
   ShieldCheck,
   ChevronRight, ArrowDown, Mail, Download
 } from 'lucide-react';

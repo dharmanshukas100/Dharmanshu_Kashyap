@@ -1,8 +1,8 @@
 import { motion, AnimatePresence } from 'motion/react';
 import { useState, useEffect } from 'react';
-import { Menu, X, Mail, ExternalLink, Download, Terminal, Cpu, Database, Network } from 'lucide-react';
+import { Menu, X, Terminal } from 'lucide-react';
 import { SiGithub } from "react-icons/si"
-import { LuLinkedin } from "react-icons/lu";
+// import { LuLinkedin } from "react-icons/lu";
 import { personalData } from '../data/portfolio';
 import { cn } from '../lib/utils';
 
