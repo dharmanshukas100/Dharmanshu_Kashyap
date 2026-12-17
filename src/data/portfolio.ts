@@ -36,6 +36,7 @@ export const personalData = {
   ],
   projects: [
     {
+      image: "/images/projects/cowatch.png",
       title: "CoWatch",
       tagline: "Virtual Theatre Platform",
       description: "A full-stack web application enables synchronized video streaming for users using real-time communication.",
@@ -44,12 +45,32 @@ export const personalData = {
       metaphor: "3D synchronized data nodes",
     },
     {
+      image: "/images/projects/podicast.png",
       title: "PodiCast",
       tagline: "Podcast Hosting Application",
       description: "Web platform for podcast creators to upload, manage, and share content with Firebase integration.",
       stack: ["JavaScript", "Firebase", "CSS3"],
       link: "https://podi-cast.vercel.app/",
       metaphor: "Waveform holographic spectrum",
+    },
+
+    {
+      image: "/images/projects/talentiq.png",
+      title: "TalentIQ",
+      tagline: "AI-Powered Candidate Matching Platform",
+      description: "AI-powered recruitment platform that uses semantic search to match, rank, and shortlist candidates based on job descriptions, with explainable results and automated reports.",
+      stack: [
+        "Python",
+        "Gradio",
+        "Sentence Transformers",
+        "PyTorch",
+        "Qdrant",
+        "Hugging Face",
+        "Pandas",
+        "NumPy"
+      ],
+      link: "YOUR_HUGGINGFACE_SPACE_URL",
+      metaphor: "AI-powered candidate matching neural network",
     },
   ],
   certification: {
