@@ -36,6 +36,24 @@ export const personalData = {
   ],
   projects: [
     {
+      image: "/images/projects/talentiq.png",
+      title: "TalentIQ",
+      tagline: "AI-Powered Candidate Matching Platform",
+      description: "AI-powered recruitment platform that uses semantic search to match, rank, and shortlist candidates based on job descriptions, with explainable results and automated reports.",
+      stack: [
+        "Python",
+        "Gradio",
+        "Sentence Transformers",
+        "PyTorch",
+        "Qdrant",
+        "Hugging Face",
+        "Pandas",
+        "NumPy"
+      ],
+      link: "YOUR_HUGGINGFACE_SPACE_URL",
+      metaphor: "AI-powered candidate matching neural network",
+    },
+    {
       image: "/images/projects/cowatch.png",
       title: "CoWatch",
       tagline: "Virtual Theatre Platform",
@@ -54,24 +72,6 @@ export const personalData = {
       metaphor: "Waveform holographic spectrum",
     },
 
-    {
-      image: "/images/projects/talentiq.png",
-      title: "TalentIQ",
-      tagline: "AI-Powered Candidate Matching Platform",
-      description: "AI-powered recruitment platform that uses semantic search to match, rank, and shortlist candidates based on job descriptions, with explainable results and automated reports.",
-      stack: [
-        "Python",
-        "Gradio",
-        "Sentence Transformers",
-        "PyTorch",
-        "Qdrant",
-        "Hugging Face",
-        "Pandas",
-        "NumPy"
-      ],
-      link: "YOUR_HUGGINGFACE_SPACE_URL",
-      metaphor: "AI-powered candidate matching neural network",
-    },
   ],
   certification: {
     title: "Introduction to Cloud Computing",
